@@ -1,0 +1,35 @@
+{
+  "version": "0.1.10",
+  "notes": "Install notes and signing status are in docs/runbooks/desktop.md.",
+  "pub_date": "2026-12-05T00:14:46.167Z",
+  "platforms": {
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRU5nV0VNMVN6ZDlsL2YxZzE1SGJrekhXNmdhUTVhbU9lNVZxaGhUY1E0UjhKZGFsclNCVVRtUS9ycGFtS3F5UUVGcElsUHM1ZVJsTVNzc2cveEhpMFFVTTRkR3RBcndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI5NDU5CWZpbGU6VmVuZE1hc3Rlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEwCnFtSFJINXpyanNETG5VdFJHWW8xZ2dpSXpKSHVacyt0cXlXRVZkY2V6K2ZBSlBFNjZwblpQUWV6SWlScWloNmRtYkdVVE03amhta25aK2Z3NjNzdEFBPT0K",
+      "url": "https://github.com/Corvalis-LLC/vendmaster-desktop-releases/releases/download/v0.1.10/VendMaster_0.1.10_x64.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRU5nV0VNMVN6ZDlsL2YxZzE1SGJrekhXNmdhUTVhbU9lNVZxaGhUY1E0UjhKZGFsclNCVVRtUS9ycGFtS3F5UUVGcElsUHM1ZVJsTVNzc2cveEhpMFFVTTRkR3RBcndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI5NDU5CWZpbGU6VmVuZE1hc3Rlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEwCnFtSFJINXpyanNETG5VdFJHWW8xZ2dpSXpKSHVacyt0cXlXRVZkY2V6K2ZBSlBFNjZwblpQUWV6SWlScWloNmRtYkdVVE03amhta25aK2Z3NjNzdEFBPT0K",
+      "url": "https://github.com/Corvalis-LLC/vendmaster-desktop-releases/releases/download/v0.1.10/VendMaster_0.1.10_x64.app.tar.gz"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRU5nV0VNMVN6ZHdNZ0kxdmUwSjlMcVdjTWJ0R05kYTAzaWFGakw1T0dxUkYzNVNrNVhTQVhkYU9CTDV2Wm16UEtTTGhJT0l1V2RBTGlMKzEyc1RDakU0ZXlwOUM5UXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI5NDcyCWZpbGU6VmVuZE1hc3Rlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEwCm5rRXZXMU8zckRkTGpmWTE4MXBGOEFabDg0M1NZNW9ZdytPdk9DcklKU0RTZ3AzUU1aSG1IM3UwRDg2VUJzUXpZYWFTeUZrdVNhS04wTnU4SVFFZ0J3PT0K",
+      "url": "https://github.com/Corvalis-LLC/vendmaster-desktop-releases/releases/download/v0.1.10/VendMaster_0.1.10_aarch64.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRU5nV0VNMVN6ZHdNZ0kxdmUwSjlMcVdjTWJ0R05kYTAzaWFGakw1T0dxUkYzNVNrNVhTQVhkYU9CTDV2Wm16UEtTTGhJT0l1V2RBTGlMKzEyc1RDakU0ZXlwOUM5UXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI5NDcyCWZpbGU6VmVuZE1hc3Rlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEwCm5rRXZXMU8zckRkTGpmWTE4MXBGOEFabDg0M1NZNW9ZdytPdk9DcklKU0RTZ3AzUU1aSG1IM3UwRDg2VUJzUXpZYWFTeUZrdVNhS04wTnU4SVFFZ0J3PT0K",
+      "url": "https://github.com/Corvalis-LLC/vendmaster-desktop-releases/releases/download/v0.1.10/VendMaster_0.1.10_aarch64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRU5nV0VNMVN6ZCtXZGJWc2FWeEs5c3hEeCtNOVRHTVhvUU5YTDlqa1h0MGs4TVZBYmovdXNySC9icEJ2dGhxUGpsMnpuaVU4S0g2TzNESmNYcXhnTVdnRis0NnoxTUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI5NjgyCWZpbGU6VmVuZE1hc3Rlcl8wLjEuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMApRNTRxMnVpdWtiWkpYUTloanJqdFRWSjY1SGRSUkdLbGhMSUpJWUtqK3R6Rzk2eUdjQ2YwT3Ztdk1TK0x0RHJ4WUE2c28xMjVGL1piY3ZFU243VlREdz09Cg==",
+      "url": "https://github.com/Corvalis-LLC/vendmaster-desktop-releases/releases/download/v0.1.10/VendMaster_0.1.10_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRU5nV0VNMVN6ZCtXZGJWc2FWeEs5c3hEeCtNOVRHTVhvUU5YTDlqa1h0MGs4TVZBYmovdXNySC9icEJ2dGhxUGpsMnpuaVU4S0g2TzNESmNYcXhnTVdnRis0NnoxTUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI5NjgyCWZpbGU6VmVuZE1hc3Rlcl8wLjEuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMApRNTRxMnVpdWtiWkpYUTloanJqdFRWSjY1SGRSUkdLbGhMSUpJWUtqK3R6Rzk2eUdjQ2YwT3Ztdk1TK0x0RHJ4WUE2c28xMjVGL1piY3ZFU243VlREdz09Cg==",
+      "url": "https://github.com/Corvalis-LLC/vendmaster-desktop-releases/releases/download/v0.1.10/VendMaster_0.1.10_x64-setup.exe"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRU5nV0VNMVN6ZDN3U1d0UkNlSTNQV0owSkFBelRmSzI4UzNRSm5tekJCVlkvNXdjR2hXREN3Yk9tRHRhWlVMd1UvSEVpcHZNcjJ6MlJOM3hmMTNFekpNZVh3dDZYeVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI5NjgyCWZpbGU6VmVuZE1hc3Rlcl8wLjEuMTBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMS4xMApFVFc0c1ZEWVJyMTIvWTNTckFWQkI5cTROeHZXYmlLN0Fzb2FvdWRjMm5lSS9JQlQ2TGhzaEJCNW43S2lMUWdweDVRZXZEN01MK1U4aDdHaXJIUnFEZz09Cg==",
+      "url": "https://github.com/Corvalis-LLC/vendmaster-desktop-releases/releases/download/v0.1.10/VendMaster_0.1.10_x64_en-US.msi"
+    }
+  }
+}
