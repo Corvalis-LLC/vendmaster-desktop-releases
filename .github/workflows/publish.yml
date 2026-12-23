@@ -1,0 +1,47 @@
+name: Publish
+
+# The public releases repository's publish workflow. The private VendMaster repository's Desktop
+# workflow pushes each main build, with this file, to the `incoming` branch (release.json plus
+# assets/); this publishes it as the latest release, which installed
+# apps read for updates (releases/latest/download/latest.json). Each update is signed with the
+# app's update key, and the app installs nothing else.
+
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: incoming
+      - name: Publish as the latest release
+        run: |
+          version="$(jq -r .version release.json)"
+          tag="v${version}"
+          jq -r .notes release.json > "${RUNNER_TEMP}/notes.md"
+          # A rerun replaces the release it made before.
+          if gh release view "${tag}" > /dev/null 2>&1; then
+            gh release delete "${tag}" --yes --cleanup-tag
+          fi
+          gh release create "${tag}" assets/* --target main --latest \
+            --title "VendMaster desktop v${version}" --notes-file "${RUNNER_TEMP}/notes.md"
+      - name: Keep the newest ten releases
+        run: |
+          gh release list --limit 100 --json tagName,createdAt \
+            --jq 'sort_by(.createdAt) | reverse | .[10:] | .[].tagName' |
+            while read -r tag; do
+              echo "Deleting release ${tag}"
+              gh release delete "${tag}" --yes --cleanup-tag
+            done
